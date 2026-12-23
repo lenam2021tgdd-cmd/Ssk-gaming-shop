@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d12">
+<title>SSK GAMING | Shop game</title>
+<style>
+:root{--bg:#090d12;--panel:#101820;--panel2:#0c131a;--line:#203b46;--cyan:#00f0c8;--blue:#00b8ff;--text:#f2fbff;--muted:#9db0ba;--red:#ff536b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#080d12ed;border-bottom:1px solid #17414a;padding:12px 15px;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(10px)}
+.logo{font-size:20px;font-weight:900;letter-spacing:1px}.logo span{color:var(--cyan);text-shadow:0 0 14px #00f0c8a0}
+button{font:inherit;cursor:pointer}.topbtn,.buy,.mainbtn{border:1px solid var(--cyan);background:linear-gradient(100deg,#007c72,#00b8a0);color:#00130f;font-weight:800;border-radius:9px;padding:10px 14px}
+.ticker{background:#092b30;color:#8ffff0;padding:8px 14px;font-size:13px;border-bottom:1px solid #14505a}
+.wrap{max-width:1050px;margin:auto;padding:15px}
+.hero{border:1px solid #087c82;border-radius:15px;padding:24px 18px;background:radial-gradient(circle at 85% 15%,#006d6850,transparent 30%),linear-gradient(125deg,#0b2530,#101323 60%,#071c23);box-shadow:0 0 24px #00e5c81c}
+.hero small{color:var(--cyan);font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(30px,7vw,48px);line-height:1.05;margin:10px 0}.hero h1 span{color:var(--cyan);text-shadow:0 0 20px #00f0c866}.hero p{color:#c0d4dc;margin:0 0 16px}
+.search{width:100%;background:#0d151c;border:1px solid #24515a;color:white;padding:13px;border-radius:9px;font-size:16px;margin:17px 0 12px}
+.heading{display:flex;align-items:center;justify-content:space-between;margin:18px 0 10px}.heading h2{font-size:19px;margin:0}.chips{display:flex;gap:8px;overflow:auto;padding:3px 0 13px}.chip{white-space:nowrap;border:1px solid #31515a;background:#101820;color:#d9f6f4;padding:8px 12px;border-radius:30px}.chip.active{background:#00a98e;color:#001b17;border-color:var(--cyan);font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.product{background:linear-gradient(145deg,#111c25,#0d141b);border:1px solid #24444e;border-radius:12px;overflow:hidden}.art{height:120px;display:grid;place-items:center;font-size:48px;background:radial-gradient(circle,#075b5c,#102330 65%,#0c1218)}.details{padding:11px}.pname{font-weight:750;min-height:42px}.price{color:var(--cyan);font-weight:900;margin:7px 0}.sub{font-size:12px;color:var(--muted);margin-bottom:9px}.buy{width:100%;padding:9px}
+.features{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0}.feature{background:#101820;border:1px solid #1d3944;border-radius:12px;padding:14px;text-align:center;color:#9cf9eb}.feature b{display:block;color:white;margin-bottom:3px}
+footer{border-top:1px solid #1b3942;background:#080d12;padding:23px 17px;color:var(--muted);line-height:1.7}footer h3{color:var(--cyan);margin:0}
+.bottom{position:sticky;bottom:0;background:#080d12f5;border-top:1px solid #21414a;display:flex;justify-content:space-around;padding:9px}.bottom a{color:#a9c5ce;text-decoration:none;text-align:center;font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:#000c;z-index:10;align-items:center;justify-content:center;padding:12px}.modal.show{display:flex}.dialog{background:#0e171e;border:1px solid #28717a;border-radius:13px;width:min(100%,540px);max-height:92vh;overflow:auto;box-shadow:0 0 35px #00e5c82a}.dialoghead{background:linear-gradient(90deg,#006a63,#008e87);padding:13px 15px;font-weight:900;display:flex;justify-content:space-between}.x{background:none;border:0;color:white;font-size:23px}.dialogbody{padding:15px}.chosen{background:#13252d;border:1px solid #28515b;padding:12px;border-radius:8px;margin-bottom:12px}.field{display:block;margin:12px 0 5px;color:#d5e9ee}.dialog input,.dialog textarea{width:100%;background:#091117;border:1px solid #31505a;border-radius:7px;padding:11px;color:white;font:inherit}.dialog textarea{min-height:65px}.payopts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.payopt{border:1px solid #31505a;background:#111e26;color:white;padding:11px;border-radius:8px}.payopt.active{border-color:var(--cyan);background:#07332f}.paybox{background:#091d20;border:1px dashed #218b80;padding:12px;border-radius:8px;color:#c8f8ee;font-size:13px}.mainbtn{width:100%;margin-top:13px}.note{font-size:12px;color:#9db0ba;line-height:1.5}.orderout{white-space:pre-wrap;color:#aafbea;font-size:13px;margin-top:10px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.art{height:155px}.wrap{padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="logo">⚡ SSK <span>GAMING</span></div><button class="topbtn" onclick="document.getElementById('products').scrollIntoView()">MUA NGAY</button></header>
+<div class="ticker">🎮 SSK GAMING • SHOP GAME ONLINE • CHỌN SẢN PHẨM VÀ GỬI YÊU CẦU ĐẶT HÀNG</div>
+<main class="wrap">
+<section class="hero"><small>WELCOME TO SSK GAMING</small><h1>LEVEL UP<br><span>YOUR GAME.</span></h1><p>Robux • Blox Fruits • Gamepass • Free Fire • Liên Quân</p><button class="topbtn" onclick="document.getElementById('products').scrollIntoView()">Khám phá sản phẩm ↓</button></section>
+<input id="search" class="search" placeholder="🔎 Tìm Robux, Gamepass, kim cương..." oninput="render()">
+<div class="heading" id="products"><h2>🔥 DANH MỤC SẢN PHẨM</h2></div><div class="chips" id="chips"></div><div class="grid" id="grid"></div>
+<section class="features"><div class="feature">🛒<b>Sản phẩm đa dạng</b>Nhiều lựa chọn game</div><div class="feature">🔒<b>Giao dịch an toàn</b>Không cung cấp mật khẩu/OTP</div><div class="feature">💬<b>Hỗ trợ khách hàng</b>Thêm kênh liên hệ chính thức</div><div class="feature">⚡<b>Xác nhận đơn</b>Kiểm tra thông tin trước thanh toán</div></section>
+</main>
+<footer><h3>⚡ SSK GAMING</h3><p>Shop game online. Vui lòng kiểm tra kỹ sản phẩm, giá và điều kiện giao dịch trước khi thanh toán.</p><p>Hỗ trợ: hãy thay dòng này bằng kênh liên hệ chính thức của shop.<br>Thời gian hỗ trợ: cập nhật tại đây.</p></footer>
+<nav class="bottom"><a href="#">⌂<br>Trang chủ</a><a href="#products">▦<br>Sản phẩm</a><a href="#contact" onclick="alert('Hãy thêm kênh liên hệ chính thức ở chân trang.')">☏<br>Hỗ trợ</a></nav>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="dialog"><div class="dialoghead">XÁC NHẬN YÊU CẦU <button class="x" onclick="closeModal()">×</button></div><div class="dialogbody"><div class="chosen" id="chosen"></div>
+<label class="field">Tên người đặt</label><input id="buyer" placeholder="Nhập tên">
+<label class="field">Kênh liên hệ</label><input id="contact" placeholder="Email hoặc số điện thoại">
+<label class="field">ID game / tên nhân vật (nếu cần)</label><input id="gameid" placeholder="Không nhập mật khẩu">
+<label class="field">Phương thức thanh toán dự kiến</label><div class="payopts"><button class="payopt active" id="bank" onclick="setPay('bank')">🏦 Chuyển khoản</button><button class="payopt" id="card" onclick="setPay('card')">🎫 Thẻ cào</button></div>
+<div class="paybox" id="paybox">Chuyển khoản ngân hàng: shop cần bổ sung tên ngân hàng, tên chủ tài khoản và số tài khoản chính xác. Chỉ thanh toán sau khi xác minh thông tin qua kênh chính thức.</div>
+<label class="field">Ghi chú đơn hàng</label><textarea id="note" placeholder="Số lượng hoặc yêu cầu thêm..."></textarea>
+<p class="note">Bản mẫu không xử lý thanh toán và không tự ghi nhận đơn. Không nhập mã thẻ cào, số serial, mật khẩu, OTP hoặc mã khôi phục vào website. Với thẻ cào, chỉ trao đổi qua nhà cung cấp/đối tác được phép và kênh hỗ trợ đã xác minh.</p>
+<button class="mainbtn" onclick="makeOrder()">TẠO PHIẾU YÊU CẦU</button><div id="result" class="orderout"></div></div></div></div>
+<script>
+const products=[
+ {n:"Robux",c:"Roblox",p:"Liên hệ báo giá",e:"💎",d:"Nạp Robux theo gói được shop xác nhận."},
+ {n:"Blox Fruits",c:"Roblox",p:"Liên hệ báo giá",e:"🏴‍☠️",d:"Vật phẩm và dịch vụ Blox Fruits."},
+ {n:"Gamepass",c:"Roblox",p:"Liên hệ báo giá",e:"🎟️",d:"Các gói Gamepass, vui lòng hỏi tình trạng."},
+ {n:"Kim cương Free Fire",c:"Free Fire",p:"Liên hệ báo giá",e:"💠",d:"Gói kim cương Free Fire."},
+ {n:"Kim cương Liên Quân",c:"Liên Quân",p:"Liên hệ báo giá",e:"🔷",d:"Gói quân huy/kim cương theo dịch vụ khả dụng."},
+ {n:"Quân huy Liên Quân",c:"Liên Quân",p:"Liên hệ báo giá",e:"🛡️",d:"Gói quân huy Liên Quân."}
+];
+let category="Tất cả",selected=null,payment="bank";
+const cats=["Tất cả",...new Set(products.map(x=>x.c))];
+function render(){document.getElementById("chips").innerHTML=cats.map(c=>`<button class="chip ${c===category?'active':''}" onclick="category='${c}';render()">${c}</button>`).join("");let q=document.getElementById("search").value.toLowerCase();let a=products.filter(x=>(category==="Tất cả"||x.c===category)&&x.n.toLowerCase().includes(q));document.getElementById("grid").innerHTML=a.map(x=>`<article class="product"><div class="art">${x.e}</div><div class="details"><div class="pname">${x.n}</div><div class="sub">${x.d}</div><div class="price">${x.p}</div><button class="buy" onclick="openOrder('${x.n}')">CHỌN SẢN PHẨM</button></div></article>`).join("")||"<p>Không tìm thấy sản phẩm.</p>"}
+function openOrder(n){selected=products.find(x=>x.n===n);document.getElementById("chosen").innerHTML="<b>"+selected.n+"</b><br>"+selected.p;document.getElementById("modal").classList.add("show");document.getElementById("result").textContent=""}
+function closeModal(){document.getElementById("modal").classList.remove("show")}
+function setPay(p){payment=p;document.getElementById("bank").classList.toggle("active",p==="bank");document.getElementById("card").classList.toggle("active",p==="card");document.getElementById("paybox").textContent=p==="bank"?"Chuyển khoản ngân hàng: shop cần bổ sung tên ngân hàng, tên chủ tài khoản và số tài khoản chính xác. Chỉ thanh toán sau khi xác minh thông tin qua kênh chính thức.":"Thẻ cào: website không nhận mã thẻ hoặc số serial. Hãy hỏi shop về phương thức nạp hợp lệ qua kênh hỗ trợ đã xác minh."}
+function makeOrder(){let name=document.getElementById("buyer").value.trim(),contact=document.getElementById("contact").value.trim();if(!name||!contact){document.getElementById("result").textContent="Vui lòng nhập tên và kênh liên hệ.";return}let id="SSK-"+Date.now().toString().slice(-7);let msg=`PHIẾU YÊU CẦU ${id}\nSản phẩm: ${selected.n}\nGiá: ${selected.p}\nTên: ${name}\nLiên hệ: ${contact}\nID game/tên nhân vật: ${document.getElementById("gameid").value}\nThanh toán dự kiến: ${payment==="bank"?"Chuyển khoản ngân hàng":"Thẻ cào - cần xác minh qua hỗ trợ"}\nGhi chú: ${document.getElementById("note").value}\nLưu ý: Chưa thanh toán; cần shop xác nhận đơn và giá.`;document.getElementById("result").textContent=msg+"\n\nBạn có thể sao chép phiếu và gửi qua kênh hỗ trợ chính thức của shop.";if(navigator.clipboard)navigator.clipboard.writeText(msg).catch(()=>{});}
+render();
+</script>
+</body></html>
